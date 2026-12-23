@@ -1,1 +1,6 @@
-{"version":5,"date":"2026-12-23"}
+{
+ "version": 6,
+ "date": "2026-12-23",
+ "body": "{\"version\":6,\"date\":\"2026-12-23\",\"what\":\"from now on the studio updates itself, when you agree; a lesson for a calm speaker with motion; the video plays smoothly while Claude works\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v6/studio-6.bin\",\"sha256\":\"02af5cfdefdc07b391689b93c909a67c6a4e36b74534a60f5a7a14a8656d595a\",\"size\":23086571}",
+ "sig": "MhSVmcIL2U5HVUt0XV6Zt968W7kpDO7MJVMP3gIiOVq6Pta8CxkjJUU7+pyjziDKNJvVau7yauSAWfMpCWqYAg=="
+}
