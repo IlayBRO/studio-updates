@@ -1,0 +1,1 @@
+The installed Studio app reads its newest version number here.
