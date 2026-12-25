@@ -1,6 +1,6 @@
 {
- "version": 7,
- "date": "2026-12-23",
- "body": "{\"version\":7,\"date\":\"2026-12-23\",\"what\":\"two new lessons for Claude: a camera that travels through what is said, and motion where every end is the next beginning; the words on the screen change with every line\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v7/studio-7.bin\",\"sha256\":\"336e8fa00d8be8b3f41f63d8aa19a0d58c419df3dc6185811b96193c0ea3796e\",\"size\":23087998}",
- "sig": "6M9UjSc9DJvLXdTksBXCArozpDIvvqsC2+RLe5qY261TaxrHUVYH7WwFVlx5CPChIBQeHtS2oq7aPVu0/jByCw=="
+ "version": 8,
+ "date": "2026-12-25",
+ "body": "{\"version\":8,\"date\":\"2026-12-25\",\"what\":\"הצילום נראה הרבה יותר טוב, הטקסט יפה יותר, ויש אפקטים חדשים.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v8/studio-8.bin\",\"sha256\":\"237401c5eef2c49d0290ca3cb3f972316c0bc6858730312ee7f69aaf5312ae99\",\"size\":13614248}",
+ "sig": "AlGfnnQYx6FO4JhrL5fdfcQ1uwwroYj3mEMRfo43/j/ccthxkig1hwYdXRwdFLfSMnvBHXp/ikXWY2Vrm+bqDg=="
 }
