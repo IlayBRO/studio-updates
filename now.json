@@ -1,6 +1,6 @@
 {
- "version": 8,
+ "version": 9,
  "date": "2026-12-25",
- "body": "{\"version\":8,\"date\":\"2026-12-25\",\"what\":\"הצילום נראה הרבה יותר טוב, הטקסט יפה יותר, ויש אפקטים חדשים.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v8/studio-8.bin\",\"sha256\":\"237401c5eef2c49d0290ca3cb3f972316c0bc6858730312ee7f69aaf5312ae99\",\"size\":13614248}",
- "sig": "AlGfnnQYx6FO4JhrL5fdfcQ1uwwroYj3mEMRfo43/j/ccthxkig1hwYdXRwdFLfSMnvBHXp/ikXWY2Vrm+bqDg=="
+ "body": "{\"version\":9,\"date\":\"2026-12-25\",\"what\":\"הרעיונות של העריכה טובים יותר, ותוקנו תקלות קטנות.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v9/studio-9.bin\",\"sha256\":\"1a48675e326322c4445ef3d902c56bb699632ef0d15c032c94f7516412d33f15\",\"size\":13615532}",
+ "sig": "2SbS5ADO/vAhLcM6RdowMfVlOGIHBXFDHIvZd1JUvbavTK1YG5bjqc4GgjidPiSnHzUc/1iT5WXQU6ZY925ECA=="
 }
