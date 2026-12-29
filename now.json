@@ -1,6 +1,6 @@
 {
- "version": 11,
+ "version": 12,
  "date": "2026-12-29",
- "body": "{\"version\":11,\"date\":\"2026-12-29\",\"what\":\"מראה חדש לגמרי: הסרטון מאיר את האתר, זכוכית, רואים בכל רגע מה Claude עושה, סמנים חדשים, ומצב סרטון שמראה גולמי מול ערוך. מסך העריכה נפתח קל יותר.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v11/studio-11.bin\",\"sha256\":\"8fe5541360a435181081167fa75a1828bb743dccf4886d0ae0f4c2b64c7235ad\",\"size\":13899456}",
- "sig": "LgXBEmg6SxQxaDs1z7iVaoaCob5JEb2tGSMYgelTkFJrDsnOLJqaaxzpxNCmKTZ0oK7chzlPm8S4ODrwSKeLBg=="
+ "body": "{\"version\":12,\"date\":\"2026-12-29\",\"what\":\"במצב סרטון רואים רק את הסרטון. קו ה-Raw מופיע רק אם מפעילים אותו בתפריט View.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v12/studio-12.bin\",\"sha256\":\"50b8189260b76b4c63934c0849737df21a7645f6819ec3a84dd1ed4cf2f6cd37\",\"size\":13899782}",
+ "sig": "gITmBm209HI9G7+IZmXpV/gJ+y+lWQrOCldDgWQnLJOQcMUdkdDLqX8tbZlv/9bXgsJFGwqGLhkhuZVilXwkCw=="
 }
