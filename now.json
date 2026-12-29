@@ -1,6 +1,6 @@
 {
- "version": 9,
- "date": "2026-12-25",
- "body": "{\"version\":9,\"date\":\"2026-12-25\",\"what\":\"הרעיונות של העריכה טובים יותר, ותוקנו תקלות קטנות.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v9/studio-9.bin\",\"sha256\":\"1a48675e326322c4445ef3d902c56bb699632ef0d15c032c94f7516412d33f15\",\"size\":13615532}",
- "sig": "2SbS5ADO/vAhLcM6RdowMfVlOGIHBXFDHIvZd1JUvbavTK1YG5bjqc4GgjidPiSnHzUc/1iT5WXQU6ZY925ECA=="
+ "version": 10,
+ "date": "2026-12-29",
+ "body": "{\"version\":10,\"date\":\"2026-12-29\",\"what\":\"סרטוני מושן חדשים: משפטים, רשימות, אחוזים ורקעים שזזים. בעריכה עם אדם: טקסט נדלק, מעברים חדשים ורעיונות טובים יותר.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v10/studio-10.bin\",\"sha256\":\"a6a780b2f9db96ff11e8a083b03250ceafa849c8367cc10917b2f216ad099dc6\",\"size\":13889774}",
+ "sig": "bUxTcA8lTgMGmIgSWQL1TGxlCtt10LbXGuRe2673yc4hgZwQQRAQRzMzJQpZO8K2sXp6+zzPyENETz6xuK65BQ=="
 }
