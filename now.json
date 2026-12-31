@@ -1,6 +1,6 @@
 {
- "version": 12,
- "date": "2026-12-29",
- "body": "{\"version\":12,\"date\":\"2026-12-29\",\"what\":\"במצב סרטון רואים רק את הסרטון. קו ה-Raw מופיע רק אם מפעילים אותו בתפריט View.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v12/studio-12.bin\",\"sha256\":\"50b8189260b76b4c63934c0849737df21a7645f6819ec3a84dd1ed4cf2f6cd37\",\"size\":13899782}",
- "sig": "gITmBm209HI9G7+IZmXpV/gJ+y+lWQrOCldDgWQnLJOQcMUdkdDLqX8tbZlv/9bXgsJFGwqGLhkhuZVilXwkCw=="
+ "version": 13,
+ "date": "2026-12-31",
+ "body": "{\"version\":13,\"date\":\"2026-12-31\",\"what\":\"קלוד מתקן באותו סרטון שפתוח אצלך, טיימר שמראה כמה זמן נשאר לעריכה, טיוטה מהירה יותר, ואפקטים משופרים.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v13/studio-13.bin\",\"sha256\":\"75d3417bc00b2d2f12e094499265522eae350f57dabe1448c08ec1829c4438e0\",\"size\":13919757}",
+ "sig": "Mx67haiyrWElZLYVC9SSMQjHtxlagk/X2axewaYXPl6XFVx0Wm6rC7/8QghrfQAoEVFnTc09bjdHkEX4gU2NCw=="
 }
