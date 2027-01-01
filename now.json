@@ -1,6 +1,6 @@
 {
- "version": 13,
- "date": "2026-12-31",
- "body": "{\"version\":13,\"date\":\"2026-12-31\",\"what\":\"קלוד מתקן באותו סרטון שפתוח אצלך, טיימר שמראה כמה זמן נשאר לעריכה, טיוטה מהירה יותר, ואפקטים משופרים.\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v13/studio-13.bin\",\"sha256\":\"75d3417bc00b2d2f12e094499265522eae350f57dabe1448c08ec1829c4438e0\",\"size\":13919757}",
- "sig": "Mx67haiyrWElZLYVC9SSMQjHtxlagk/X2axewaYXPl6XFVx0Wm6rC7/8QghrfQAoEVFnTc09bjdHkEX4gU2NCw=="
+ "version": 14,
+ "date": "2027-01-01",
+ "body": "{\"version\":14,\"date\":\"2027-01-01\",\"what\":\"עריכות טובות יותר: העורך חושב על הרעיון לפני שהוא בונה, אפקטים שקשורים למילה, שתי מצלמות בסרטון אחד, מסך נקי יותר, ואפשר להמשיך סרטון גם בלי Claude\",\"url\":\"https://github.com/IlayBRO/studio-updates/releases/download/v14/studio-14.bin\",\"sha256\":\"76af4967003f8f7492876b2b8c0952bfae444b8cd98bd93455738308b9db52da\",\"size\":14039179}",
+ "sig": "FYnHfRaVNW0qU04PyyKvD9MVi8uTyGSsZ0WnKpp53+hli8qhLI1nsdSsoLXICV2GUyoJdb9im6wgQQ1Wl2LXDQ=="
 }
